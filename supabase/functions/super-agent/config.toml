@@ -1,0 +1,7 @@
+[functions.super-agent]
+# The Super Agent authenticates via an HS256 `sa_token` cookie set at admin login
+# and verified inside the function with ADMIN_SESSION_SECRET. It is NOT a
+# Supabase-issued JWT, so the gateway must NOT enforce JWT — otherwise our custom
+# token is rejected before reaching the function. In the Dashboard this is the
+# "Verify JWT" toggle (set it OFF).
+verify_jwt = false
